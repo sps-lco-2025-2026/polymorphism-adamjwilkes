@@ -1,4 +1,5 @@
 <Solution>
-  <Project Path="PolymorphismExample.App/PolymorphismExample.App.csproj" />
-  <Project Path="PolymorphismExample.Lib/PolymorphismExample.Lib.csproj" />
+  <Project Path="Polymorphism.App/Polymorphism.App.csproj" />
+  <Project Path="Polymorphism.Lib/Polymorphism.Lib.csproj" />
+  <Project Path="TestProject1/TestProject1.csproj" />
 </Solution>
